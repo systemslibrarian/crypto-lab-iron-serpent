@@ -78,3 +78,16 @@ npm test
 *Part of the [Crypto Lab](https://crypto-lab.systemslibrarian.dev/) suite.*
 
 *"So whether you eat or drink or whatever you do, do it all for the glory of God." — 1 Corinthians 10:31*
+
+## Further reading
+
+<!-- BEGIN GENERATED FURTHER READING -->
+
+- **Serpent submission specification.** Ross Anderson, Eli Biham, Lars Knudsen. Serpent: A Proposal for the Advanced Encryption Standard. AES submission, 1998. [Author-hosted specification](https://www.cl.cam.ac.uk/archive/rja14/Papers/serpent.pdf). The submission specification already cited by the implementation; author order follows its title page.
+- **Argon2 password derivation.** Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson. Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications. RFC 9106, 2021. [doi:10.17487/RFC9106](https://doi.org/10.17487/RFC9106). Reference for Argon2id in the password-to-master-key step.
+- **HKDF key separation.** Hugo Krawczyk, Pasi Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). RFC 5869, 2010. [doi:10.17487/RFC5869](https://doi.org/10.17487/RFC5869). Reference for deriving separate encryption and authentication keys.
+- **SHA-256 hash function.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defining standard for the SHA-256 component used by the Web Crypto operations.
+
+<!-- END GENERATED FURTHER READING -->
+
+The page and this list share `demos/iron-serpent/src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](demos/iron-serpent/docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.

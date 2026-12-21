@@ -1,0 +1,75 @@
+{
+  "checkedUtc": "2026-12-21T11:13:59.369379+00:00",
+  "scope": "Bibliographic DOI, author and edition checks for defining constructions and secure-implementation standards. No changes to cryptographic algorithms, attack exercises, hardness estimates or existing research claims; rollout acceptance states unchanged.",
+  "records": [
+    {
+      "catalogId": "CL18599",
+      "catalogRowAtCheck": 43624,
+      "doi": "10.17487/RFC9106",
+      "crossrefDoi": "10.17487/rfc9106",
+      "title": "Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications",
+      "authors": [
+        "A. Biryukov",
+        "D. Dinu",
+        "D. Khovratovich",
+        "S. Josefsson"
+      ],
+      "editors": [],
+      "year": 2021,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc9106",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC9106"
+    },
+    {
+      "catalogId": "CL18604",
+      "catalogRowAtCheck": 43637,
+      "doi": "10.17487/RFC5869",
+      "crossrefDoi": "10.17487/rfc5869",
+      "title": [
+        "HMAC-based Extract-and-Expand Key Derivation Function (HKDF)"
+      ],
+      "subtitle": [],
+      "authors": [
+        "H. Krawczyk",
+        "P. Eronen"
+      ],
+      "editors": [],
+      "year": 2010,
+      "publisher": "RFC Editor",
+      "crossrefPages": null,
+      "officialSource": "https://www.rfc-editor.org/info/rfc5869",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC5869",
+      "note": null
+    },
+    {
+      "catalogId": "CL18621",
+      "catalogRowAtCheck": 43654,
+      "doi": "10.6028/NIST.FIPS.180-4",
+      "crossrefDoi": "10.6028/nist.fips.180-4",
+      "title": "Secure hash standard",
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "year": "2015",
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "crossrefPages": null,
+      "officialSource": "https://csrc.nist.gov/pubs/fips/180-4/upd1/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.180-4",
+      "note": null
+    }
+  ],
+  "otherReferences": [
+    {
+      "label": "Serpent submission specification",
+      "citation": "Ross Anderson, Eli Biham, Lars Knudsen. Serpent: A Proposal for the Advanced Encryption Standard. AES submission, 1998.",
+      "doi": null,
+      "catalogId": null,
+      "checkedUtc": "2026-12-21",
+      "officialSource": "https://www.cl.cam.ac.uk/archive/rja14/Papers/serpent.pdf",
+      "linkLabel": "Author-hosted specification",
+      "noDoiReason": "No DOI is printed on the consulted submission title page. The DOI for the earlier Serpent: A New Block Cipher Proposal is a distinct publication and is not assigned to this PDF.",
+      "note": "The submission specification already cited by the implementation; author order follows its title page."
+    }
+  ]
+}

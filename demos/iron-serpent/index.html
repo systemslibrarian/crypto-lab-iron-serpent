@@ -548,7 +548,22 @@
 
     </div>
     <!-- No opacity here: dimming the muted text color drops it below WCAG AA contrast. -->
-    <footer style="text-align:center; padding: 1.5rem; font-size: 0.85rem; margin-top: 2rem; border-top: none;">
+    <!-- BEGIN GENERATED FURTHER READING -->
+
+<section id="further-reading" aria-labelledby="further-reading-title">
+    <h2 id="further-reading-title">Further reading</h2>
+    <p>Specification and standards for the block cipher, password derivation, key separation and hash function used by the lab.</p>
+    <ul role="list">
+      <li role="listitem"><strong>Serpent submission specification.</strong> Ross Anderson, Eli Biham, Lars Knudsen. Serpent: A Proposal for the Advanced Encryption Standard. AES submission, 1998. <a href="https://www.cl.cam.ac.uk/archive/rja14/Papers/serpent.pdf" target="_blank" rel="noopener noreferrer">Author-hosted specification</a>. The submission specification already cited by the implementation; author order follows its title page.</li>
+      <li role="listitem"><strong>Argon2 password derivation.</strong> Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson. Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications. RFC 9106, 2021. <a href="https://doi.org/10.17487/RFC9106" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC9106</a>. Reference for Argon2id in the password-to-master-key step.</li>
+      <li role="listitem"><strong>HKDF key separation.</strong> Hugo Krawczyk, Pasi Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). RFC 5869, 2010. <a href="https://doi.org/10.17487/RFC5869" target="_blank" rel="noopener noreferrer">doi:10.17487/RFC5869</a>. Reference for deriving separate encryption and authentication keys.</li>
+      <li role="listitem"><strong>SHA-256 hash function.</strong> National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, 2015. <a href="https://doi.org/10.6028/NIST.FIPS.180-4" target="_blank" rel="noopener noreferrer">doi:10.6028/NIST.FIPS.180-4</a>. Defining standard for the SHA-256 component used by the Web Crypto operations.</li>
+    </ul>
+  </section>
+
+<!-- END GENERATED FURTHER READING -->
+
+<footer style="text-align:center; padding: 1.5rem; font-size: 0.85rem; margin-top: 2rem; border-top: none;">
       <p style="margin: 0 0 0.75rem;">Related demos:
         <a href="https://systemslibrarian.github.io/crypto-lab-aes-modes/" target="_blank" rel="noreferrer">crypto-lab-aes-modes</a> ·
         <a href="https://systemslibrarian.github.io/crypto-lab-world-ciphers/" target="_blank" rel="noreferrer">crypto-lab-world-ciphers</a> ·

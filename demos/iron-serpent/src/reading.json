@@ -1,0 +1,37 @@
+[
+  {
+    "label": "Serpent submission specification",
+    "citation": "Ross Anderson, Eli Biham, Lars Knudsen. Serpent: A Proposal for the Advanced Encryption Standard. AES submission, 1998.",
+    "doi": null,
+    "catalogId": null,
+    "checkedUtc": "2026-12-21",
+    "officialSource": "https://www.cl.cam.ac.uk/archive/rja14/Papers/serpent.pdf",
+    "linkLabel": "Author-hosted specification",
+    "noDoiReason": "No DOI is printed on the consulted submission title page. The DOI for the earlier Serpent: A New Block Cipher Proposal is a distinct publication and is not assigned to this PDF.",
+    "note": "The submission specification already cited by the implementation; author order follows its title page."
+  },
+  {
+    "label": "Argon2 password derivation",
+    "citation": "Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson. Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications. RFC 9106, 2021.",
+    "doi": "10.17487/RFC9106",
+    "catalogId": "CL18599",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for Argon2id in the password-to-master-key step."
+  },
+  {
+    "label": "HKDF key separation",
+    "citation": "Hugo Krawczyk, Pasi Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). RFC 5869, 2010.",
+    "doi": "10.17487/RFC5869",
+    "catalogId": "CL18604",
+    "checkedUtc": "2026-12-21",
+    "note": "Reference for deriving separate encryption and authentication keys."
+  },
+  {
+    "label": "SHA-256 hash function",
+    "citation": "National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, 2015.",
+    "doi": "10.6028/NIST.FIPS.180-4",
+    "catalogId": "CL18621",
+    "checkedUtc": "2026-12-21",
+    "note": "Defining standard for the SHA-256 component used by the Web Crypto operations."
+  }
+]
