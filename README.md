@@ -87,6 +87,7 @@ npm test
 - **Argon2 password derivation.** Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson. Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications. RFC 9106, 2021. [doi:10.17487/RFC9106](https://doi.org/10.17487/RFC9106). Reference for Argon2id in the password-to-master-key step.
 - **HKDF key separation.** Hugo Krawczyk, Pasi Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). RFC 5869, 2010. [doi:10.17487/RFC5869](https://doi.org/10.17487/RFC5869). Reference for deriving separate encryption and authentication keys.
 - **SHA-256 hash function.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defining standard for the SHA-256 component used by the Web Crypto operations.
+- **HMAC authentication construction.** H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997. [doi:10.17487/RFC2104](https://doi.org/10.17487/RFC2104). The HMAC construction specifies the authentication layer instantiated here with SHA-256 around the Serpent-CTR ciphertext. It complements Argon2id password derivation and HKDF key separation; the complete envelope remains a lab-local format.
 
 <!-- END GENERATED FURTHER READING -->
 
