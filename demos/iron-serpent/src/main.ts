@@ -154,6 +154,19 @@ async function init() {
   };
   ($('tour-reveal') as HTMLButtonElement).addEventListener('click', () => revealExhibits(true));
 
+  // The exhibit strip links every exhibit. A link (or a shared URL) to one
+  // that is still locked opens the exhibits, then scrolls to it: the browser
+  // cannot scroll to an anchor that is not rendered.
+  const openLinkedExhibit = () => {
+    const id = location.hash.slice(1);
+    const target = id ? document.getElementById(id) : null;
+    if (!target || exhibitsRevealed || !$('advanced-exhibits').contains(target)) return;
+    revealExhibits(false);
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    target.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  };
+  window.addEventListener('hashchange', openLinkedExhibit);
+
   // --- Password toggle ---
   for (const prefix of ['enc', 'dec']) {
     const input = $(`${prefix}-pass`) as HTMLInputElement;
@@ -392,6 +405,9 @@ async function init() {
 
   // --- CTR mode explainer ---
   renderCtrExplainer($('ctr-container'));
+
+  // A page opened at a locked exhibit's anchor opens the exhibits now that they are drawn.
+  openLinkedExhibit();
 
   // --- Benchmark ---
   $('bench-btn').addEventListener('click', async () => {

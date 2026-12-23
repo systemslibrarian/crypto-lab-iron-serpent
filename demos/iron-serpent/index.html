@@ -147,6 +147,20 @@
           <p class="cl-hero-why-text">Real secrecy needs more than a strong cipher: a weak passphrase, a reused nonce, or a missing MAC each breaks the whole scheme. Seeing these pieces work together is how you learn to trust — or distrust — an encryption tool.</p>
         </aside>
       </header>
+      <!-- Exhibit strip: one link per exhibit. A link to an exhibit still locked
+           behind the guided tour opens the exhibits first (src/main.ts). -->
+      <nav class="exhibit-strip" aria-label="Exhibits">
+        <ol role="list">
+          <li><a class="exhibit-strip-item" href="#crypto-panels"><span class="exhibit-strip-num" aria-hidden="true">01</span> Encrypt / Decrypt</a></li>
+          <li><a class="exhibit-strip-item" href="#tour-card"><span class="exhibit-strip-num" aria-hidden="true">02</span> Start here</a></li>
+          <li><a class="exhibit-strip-item" href="#rounds-section"><span class="exhibit-strip-num" aria-hidden="true">03</span> Inside Serpent: the 32 rounds</a></li>
+          <li><a class="exhibit-strip-item" href="#vis-section"><span class="exhibit-strip-num" aria-hidden="true">04</span> Security Margin</a></li>
+          <li><a class="exhibit-strip-item" href="#avalanche-section"><span class="exhibit-strip-num" aria-hidden="true">05</span> Avalanche Effect</a></li>
+          <li><a class="exhibit-strip-item" href="#ctr-section"><span class="exhibit-strip-num" aria-hidden="true">06</span> CTR Mode</a></li>
+          <li><a class="exhibit-strip-item" href="#bench-section"><span class="exhibit-strip-num" aria-hidden="true">07</span> Performance Comparison</a></li>
+          <li><a class="exhibit-strip-item" href="#about-section"><span class="exhibit-strip-num" aria-hidden="true">08</span> About Serpent</a></li>
+        </ol>
+      </nav>
       <div id="init-status" class="status-banner" role="status" aria-live="polite">Initializing Serpent-256 WASM engine…</div>
 
       <!-- Encrypt / Decrypt panels -->
@@ -546,8 +560,6 @@
       </section>
       </main>
 
-    </div>
-    <!-- No opacity here: dimming the muted text color drops it below WCAG AA contrast. -->
     <!-- BEGIN GENERATED FURTHER READING -->
 
 <section id="further-reading" aria-labelledby="further-reading-title">
@@ -582,9 +594,11 @@
 
 <!-- END GENERATED RELATED DEMOS -->
 
-<footer style="text-align:center; padding: 1.5rem; font-size: 0.85rem; margin-top: 2rem; border-top: none;">
-      Whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31
+    <!-- No opacity here: dimming the muted text color drops it below WCAG AA contrast. -->
+    <footer class="scripture-footer">
+      <p>So whether you eat or drink or whatever you do, do it all for the glory of God. — 1 Corinthians 10:31</p>
     </footer>
+    </div>
     <script>
       // Set Argon2 WASM path before module loads
       self.argon2WasmPath = './argon2.wasm';
