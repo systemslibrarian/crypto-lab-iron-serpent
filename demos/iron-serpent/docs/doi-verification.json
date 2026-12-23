@@ -77,6 +77,60 @@
       "checkedUtc": "2026-12-22T02:02:44.066372+00:00",
       "catalogRowAtCheck": 44903,
       "catalogIdentityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22."
+    },
+    {
+      "doi": "10.1007/978-3-540-89754-5_24",
+      "title": "A Differential-Linear Attack on 12-Round Serpent",
+      "authors": [
+        "Orr Dunkelman",
+        "Sebastiaan Indesteege",
+        "Nathan Keller"
+      ],
+      "year": 2008,
+      "venue": "Progress in Cryptology – INDOCRYPT 2008",
+      "publisher": "Springer",
+      "pages": "308–321",
+      "citation": "Orr Dunkelman, Sebastiaan Indesteege, Nathan Keller. A Differential-Linear Attack on 12-Round Serpent. Progress in Cryptology – INDOCRYPT 2008, Springer, 2008, pp. 308–321.",
+      "catalogId": "CL23751",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/978-3-540-89754-5_24",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row and OpenAlex on 2026-12-23."
+    },
+    {
+      "doi": "10.1145/1180405.1180435",
+      "title": "A Natural Language Approach to Automated Cryptanalysis of Two-time Pads",
+      "authors": [
+        "Joshua Mason",
+        "Kathryn Watkins",
+        "Jason M. Eisner",
+        "Adam Stubblefield"
+      ],
+      "year": 2006,
+      "venue": "Proceedings of the 13th ACM Conference on Computer and Communications Security (CCS 2006)",
+      "publisher": "Association for Computing Machinery",
+      "pages": "235–244",
+      "citation": "Joshua Mason, Kathryn Watkins, Jason Eisner, Adam Stubblefield. A Natural Language Approach to Automated Cryptanalysis of Two-time Pads. Proceedings of the 13th ACM Conference on Computer and Communications Security (CCS 2006), ACM, 2006, pp. 235–244.",
+      "catalogId": "TP067",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/1180405.1180435",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row and OpenAlex on 2026-12-23."
+    },
+    {
+      "doi": "10.1007/3-540-44448-3_41",
+      "title": "Authenticated Encryption: Relations among Notions and Analysis of the Generic Composition Paradigm",
+      "authors": [
+        "Mihir Bellare",
+        "Chanathip Namprempre"
+      ],
+      "year": 2000,
+      "venue": "Advances in Cryptology – ASIACRYPT 2000",
+      "publisher": "Springer",
+      "pages": "531–545",
+      "citation": "Mihir Bellare, Chanathip Namprempre. Authenticated Encryption: Relations among Notions and Analysis of the Generic Composition Paradigm. Advances in Cryptology – ASIACRYPT 2000, Springer, 2000, pp. 531–545.",
+      "catalogId": "CL615",
+      "checkedUtc": "2026-12-23",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-44448-3_41",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row and OpenAlex on 2026-12-23."
     }
   ],
   "otherReferences": [
@@ -127,6 +181,24 @@
         "catalogReviewStatusAtCheck": "Not reviewed",
         "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
         "selectionReason": "The HMAC construction specifies the authentication layer instantiated here with SHA-256 around the Serpent-CTR ciphertext. It complements Argon2id password derivation and HKDF key separation; the complete envelope remains a lab-local format."
+      },
+      {
+        "doi": "10.1007/978-3-540-89754-5_24",
+        "catalogId": "CL23751",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row and OpenAlex on 2026-12-23.",
+        "selectionReason": "A differential-linear attack on Serpent reduced to 12 of its 32 rounds: a reduced-round result of the kind that Serpent's 12-round bar in the Security Margin exhibit marks, not an attack on the full cipher."
+      },
+      {
+        "doi": "10.1145/1180405.1180435",
+        "catalogId": "TP067",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row and OpenAlex on 2026-12-23.",
+        "selectionReason": "Recovers messages encrypted under the same keystream automatically, knowing only the type of each message, with a statistical language model: why the reused nonce in the CTR Mode exhibit is catastrophic once CT1 ⊕ CT2 = PT1 ⊕ PT2 is exposed."
+      },
+      {
+        "doi": "10.1007/3-540-44448-3_41",
+        "catalogId": "CL615",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row and OpenAlex on 2026-12-23.",
+        "selectionReason": "Relates the notions of authenticated encryption and analyses the generic composition paradigm, the ways of building it from an encryption scheme and a MAC: the background to the encrypt-then-MAC order whose verify-then-decrypt check the Tamper lab shows refusing a flipped bit."
       }
     ]
   },

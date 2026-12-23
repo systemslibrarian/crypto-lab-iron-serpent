@@ -11,6 +11,22 @@
     "note": "The submission specification already cited by the implementation; author order follows its title page."
   },
   {
+    "label": "Differential-linear attack on 12-round Serpent",
+    "citation": "Orr Dunkelman, Sebastiaan Indesteege, Nathan Keller. A Differential-Linear Attack on 12-Round Serpent. Progress in Cryptology – INDOCRYPT 2008, Springer, 2008, pp. 308–321.",
+    "doi": "10.1007/978-3-540-89754-5_24",
+    "catalogId": "CL23751",
+    "checkedUtc": "2026-12-23",
+    "note": "A differential-linear attack on Serpent reduced to 12 of its 32 rounds: a reduced-round result of the kind that Serpent's 12-round bar in the Security Margin exhibit marks, not an attack on the full cipher."
+  },
+  {
+    "label": "Keystream-reuse attack on two-time pads",
+    "citation": "Joshua Mason, Kathryn Watkins, Jason Eisner, Adam Stubblefield. A Natural Language Approach to Automated Cryptanalysis of Two-time Pads. Proceedings of the 13th ACM Conference on Computer and Communications Security (CCS 2006), ACM, 2006, pp. 235–244.",
+    "doi": "10.1145/1180405.1180435",
+    "catalogId": "TP067",
+    "checkedUtc": "2026-12-23",
+    "note": "Recovers messages encrypted under the same keystream automatically, knowing only the type of each message, with a statistical language model: why the reused nonce in the CTR Mode exhibit is catastrophic once CT1 ⊕ CT2 = PT1 ⊕ PT2 is exposed."
+  },
+  {
     "label": "Argon2 password derivation",
     "citation": "Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson. Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications. RFC 9106, 2021.",
     "doi": "10.17487/RFC9106",
@@ -41,5 +57,13 @@
     "catalogId": "CL20103",
     "checkedUtc": "2026-12-22",
     "note": "The HMAC construction specifies the authentication layer instantiated here with SHA-256 around the Serpent-CTR ciphertext. It complements Argon2id password derivation and HKDF key separation; the complete envelope remains a lab-local format."
+  },
+  {
+    "label": "Generic composition of encryption and MAC",
+    "citation": "Mihir Bellare, Chanathip Namprempre. Authenticated Encryption: Relations among Notions and Analysis of the Generic Composition Paradigm. Advances in Cryptology – ASIACRYPT 2000, Springer, 2000, pp. 531–545.",
+    "doi": "10.1007/3-540-44448-3_41",
+    "catalogId": "CL615",
+    "checkedUtc": "2026-12-23",
+    "note": "Relates the notions of authenticated encryption and analyses the generic composition paradigm, the ways of building it from an encryption scheme and a MAC: the background to the encrypt-then-MAC order whose verify-then-decrypt check the Tamper lab shows refusing a flipped bit."
   }
 ]

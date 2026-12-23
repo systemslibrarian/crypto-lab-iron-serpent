@@ -100,12 +100,29 @@ Test vectors are sourced from the official AES submission package:
 
 <!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
 - **Serpent submission specification.** Ross Anderson, Eli Biham, Lars Knudsen. Serpent: A Proposal for the Advanced Encryption Standard. AES submission, 1998. [Author-hosted specification](https://www.cl.cam.ac.uk/archive/rja14/Papers/serpent.pdf). The submission specification already cited by the implementation; author order follows its title page.
+- **Differential-linear attack on 12-round Serpent.** Orr Dunkelman, Sebastiaan Indesteege, Nathan Keller. A Differential-Linear Attack on 12-Round Serpent. Progress in Cryptology – INDOCRYPT 2008, Springer, 2008, pp. 308–321. [doi:10.1007/978-3-540-89754-5_24](https://doi.org/10.1007/978-3-540-89754-5_24). A differential-linear attack on Serpent reduced to 12 of its 32 rounds: a reduced-round result of the kind that Serpent's 12-round bar in the Security Margin exhibit marks, not an attack on the full cipher.
+- **Keystream-reuse attack on two-time pads.** Joshua Mason, Kathryn Watkins, Jason Eisner, Adam Stubblefield. A Natural Language Approach to Automated Cryptanalysis of Two-time Pads. Proceedings of the 13th ACM Conference on Computer and Communications Security (CCS 2006), ACM, 2006, pp. 235–244. [doi:10.1145/1180405.1180435](https://doi.org/10.1145/1180405.1180435). Recovers messages encrypted under the same keystream automatically, knowing only the type of each message, with a statistical language model: why the reused nonce in the CTR Mode exhibit is catastrophic once CT1 ⊕ CT2 = PT1 ⊕ PT2 is exposed.
 - **Argon2 password derivation.** Alex Biryukov, Daniel Dinu, Dmitry Khovratovich, Simon Josefsson. Argon2 Memory-Hard Function for Password Hashing and Proof-of-Work Applications. RFC 9106, 2021. [doi:10.17487/RFC9106](https://doi.org/10.17487/RFC9106). Reference for Argon2id in the password-to-master-key step.
 - **HKDF key separation.** Hugo Krawczyk, Pasi Eronen. HMAC-based Extract-and-Expand Key Derivation Function (HKDF). RFC 5869, 2010. [doi:10.17487/RFC5869](https://doi.org/10.17487/RFC5869). Reference for deriving separate encryption and authentication keys.
 - **SHA-256 hash function.** National Institute of Standards and Technology (US). Secure Hash Standard (SHS). FIPS 180-4, 2015. [doi:10.6028/NIST.FIPS.180-4](https://doi.org/10.6028/NIST.FIPS.180-4). Defining standard for the SHA-256 component used by the Web Crypto operations.
 - **HMAC authentication construction.** H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997. [doi:10.17487/RFC2104](https://doi.org/10.17487/RFC2104). The HMAC construction specifies the authentication layer instantiated here with SHA-256 around the Serpent-CTR ciphertext. It complements Argon2id password derivation and HKDF key separation; the complete envelope remains a lab-local format.
+- **Generic composition of encryption and MAC.** Mihir Bellare, Chanathip Namprempre. Authenticated Encryption: Relations among Notions and Analysis of the Generic Composition Paradigm. Advances in Cryptology – ASIACRYPT 2000, Springer, 2000, pp. 531–545. [doi:10.1007/3-540-44448-3_41](https://doi.org/10.1007/3-540-44448-3_41). Relates the notions of authenticated encryption and analyses the generic composition paradigm, the ways of building it from an encryption scheme and a MAC: the background to the encrypt-then-MAC order whose verify-then-decrypt check the Tamper lab shows refusing a flipped bit.
 
 <!-- END GENERATED FURTHER READING -->
 
-The page and this list share `src/reading.json`. Run `npm run reading:write` in the application directory after editing it; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+The page and these lists share `src/reading.json` and `src/related.json`. Run `npm run reading:write` in the application directory after editing them; the build runs `npm run reading:check`. [The verification record](docs/doi-verification.json) records bibliographic metadata and editions. Existing cryptographic code and dated research claims are unchanged.
+
+## Related demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [AES Modes](https://systemslibrarian.github.io/crypto-lab-aes-modes/)
+- [World Ciphers](https://systemslibrarian.github.io/crypto-lab-world-ciphers/)
+- [ChaCha20 Stream](https://systemslibrarian.github.io/crypto-lab-chacha20-stream/)
+- [Shadow Vault](https://systemslibrarian.github.io/crypto-lab-shadow-vault/)
+- [KDF Arena](https://systemslibrarian.github.io/crypto-lab-kdf-arena/)
+
+<!-- END GENERATED RELATED DEMOS -->
